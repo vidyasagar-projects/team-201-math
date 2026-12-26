@@ -1,0 +1,71 @@
+/* High-contrast, large-print styles. --fs (worksheet digits) and --ui (buttons) are set from the size menu. */
+:root {
+  --fs: 4.5rem;
+  --ui: 2.4rem;
+  --cell: calc(var(--fs) * 0.95);
+  --bg: #000;
+  --fg: #fff;
+  --hl: #ffd400;       /* scan highlight and cursor */
+  --edit: #8fb8ff;     /* boxes you can write in */
+  --bad: #ff5c5c;
+  --good: #4cff7a;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg); color: var(--fg);
+  font-family: "Atkinson Hyperlegible", Verdana, "DejaVu Sans", Arial, sans-serif;
+  display: grid; grid-template-rows: auto 1fr auto; min-height: 100vh;
+  user-select: none; -webkit-user-select: none; touch-action: manipulation;
+}
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .4rem 1rem; border-bottom: 3px solid #444; }
+h1 { font-size: calc(var(--ui) * 0.9); margin: 0; }
+.status { font-size: calc(var(--ui) * 1.1); font-weight: bold; }
+.status.ok { color: var(--good); }
+.status.bad { color: var(--bad); }
+
+main { overflow: auto; padding: 1rem 1.5rem; }
+.question { font-size: var(--ui); font-weight: bold; line-height: 1.3; max-width: 40ch; }
+.hint { font-size: calc(var(--ui) * 0.6); line-height: 1.5; color: #ddd; }
+.small-hint { font-size: calc(var(--ui) * 0.5); }
+.splash { text-align: center; display: flex; flex-direction: column; align-items: center; }
+.splash .question { max-width: none; }
+
+/* ---------- worksheet ---------- */
+.sheet { font-size: var(--fs); font-weight: bold; font-variant-numeric: tabular-nums; display: inline-block; }
+.srow { display: flex; align-items: center; min-height: calc(var(--fs) * 1.25); }
+.srow.small { font-size: calc(var(--fs) * 0.6); min-height: calc(var(--fs) * 0.9); }
+.srow.rule { min-height: 0; height: .1em; background: var(--fg); margin: .1em 0; }
+.prefix { display: inline-block; text-align: right; padding-right: .2em; white-space: nowrap; }
+.cell {
+  display: inline-flex; justify-content: center; align-items: center;
+  width: var(--cell); height: 1.2em; margin: 0; position: relative;
+}
+.cell.edit { border-bottom: .06em dashed var(--edit); }
+.cell.field { justify-content: flex-end; padding: 0 .2em; margin-right: .3em; border: .05em solid var(--edit); }
+.cell.field:not(.edit) { border-color: transparent; }
+.cell.sep { border-right: .1em solid var(--fg); margin-right: .5em; }
+.cell.cursor { background: var(--hl); color: #000; outline: .08em solid var(--hl); outline-offset: .02em; }
+.cell.wrong { background: var(--bad); color: #000; outline: .1em solid var(--bad); }
+.cell.cursor.wrong { background: var(--hl); outline-color: var(--bad); outline-width: .14em; }
+.cell.struck::after { content: ""; position: absolute; left: 10%; right: 10%; top: 50%; height: .08em; background: var(--bad); transform: rotate(-20deg); }
+.note { font-size: .45em; color: #bbb; margin-left: .6em; }
+
+/* ---------- scan panel ---------- */
+#panel { border-top: 3px solid #444; padding: .5rem; display: flex; flex-direction: column; gap: .5rem; max-height: 55vh; overflow: auto; }
+.scan-row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding: .4rem; border-radius: .6rem; outline: .3rem solid transparent; }
+.row-name { font-size: calc(var(--ui) * 0.55); color: #ccc; min-width: 5em; }
+.scan-item {
+  font: inherit; font-size: var(--ui); font-weight: bold;
+  min-width: 2.2em; min-height: 1.8em; padding: .1em .5em;
+  background: #1d1d1d; color: var(--fg); border: .12rem solid #888; border-radius: .4em; cursor: pointer;
+}
+.scan-item.digit { min-width: 1.6em; }
+.scan-row.hl-row { outline-color: var(--hl); background: #332b00; }
+.scan-item.hl { background: var(--hl); color: #000; border-color: var(--hl); outline: .3rem solid #fff; outline-offset: .15rem; transform: scale(1.08); }
+body.paused #panel { opacity: .5; }
+body.paused header::after { content: "Paused"; font-size: var(--ui); color: var(--hl); }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) { .scan-item.hl { transform: none; } }

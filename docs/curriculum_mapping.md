@@ -1,43 +1,41 @@
 # Curriculum Mapping
 
 ## Project Title
-[Enter application name]
+Math Assistant (Team 201)
 
 ## Curriculum Alignment
 
 | Field | Description |
 |---|---|
-| NCERT Class / Grade | |
-| Textbook | |
-| Chapter | |
-| Mathematics Competency | |
-| Learning Outcome | |
-| Target Learners | |
+| NCERT Class / Grade | *To be added by the team* |
+| Textbook | *To be added by the team* |
+| Chapter | *To be added by the team* |
+| Mathematics Competency | Whole-number operations and LCM |
+| Learning Outcome | Completes multi-digit calculations step by step |
+| Target Learners | Children who use switch access or need large print |
 
 ## Learning Objectives
 
-List the mathematical skills and concepts that the application intends to develop.
-
-1. 
-2. 
-3. 
+1. Add with carrying and subtract with borrowing.
+2. Multiply using partial products and divide using long division.
+3. Find the LCM of two numbers using prime divisors.
 
 ## Learning Activity
 
-Describe the mathematical activity or game used to achieve the learning objectives.
+The learner enters two numbers and completes the worksheet for the chosen operation.
 
 ## Learning Progression
 
-Explain how the activity progresses from simpler to more challenging tasks.
+The learner or teacher moves from small to larger numbers, and from addition towards long division and LCM. Levels are not set automatically.
 
 ## Assessment and Feedback
 
-Describe how the application identifies learner responses and provides feedback.
+*Check* confirms a correct sheet, or takes the learner to the first mistake and names its row and column.
 
 ## Accessibility and Learning
 
-Explain how accessibility features support the achievement of the mathematical learning objectives.
+Switch access lets the learner enter every digit independently, and speech gives the current place value (ones, tens, hundreds).
 
 ## References
 
-List the relevant textbook chapters, curriculum documents, or other educational references.
+*To be added by the team*

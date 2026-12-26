@@ -1,28 +1,13 @@
 # Application Assets
 
-This directory contains the images, audio files, animations, icons, and other assets used by the application.
+The application's assets are kept in `src/assets/`, so that `src/` can be opened or hosted on its own.
 
 ## Asset Inventory
 
 | Asset Name | Purpose | Source | Licence |
 |---|---|---|---|
-| | | | |
-| | | | |
-
-## Guidelines
-
-- Use original, openly licensed, or legally reusable assets.
-- Acknowledge third-party assets and their sources.
-- Include attribution where required by the licence.
-- Ensure that visual assets support the intended mathematics learning activity.
-- Avoid unnecessary visual clutter.
-- Provide text alternatives for meaningful images where appropriate.
-- Ensure that audio assets are accompanied by visual or textual alternatives where necessary.
+| `src/assets/math.png` | Logo and browser icon | Math Assistant 2.0 (Anna University, 2008) | Released with the original program under the GNU General Public License |
 
 ## Audio and Language
 
-Describe the language and purpose of the audio assets.
-
-## Additional Notes
-
-Document any asset-specific requirements or dependencies.
+There are no audio files. Speech is produced in English by the browser.

@@ -1,10 +1,10 @@
 # Accessibility Features
 
 ## Project Title
-[Enter the application name]
+Math Assistant (Team 201)
 
 ## Target Learners
-[Describe the intended learners and their accessibility needs.]
+Children with motor disabilities who use one or two switches, and children with low vision who need large print and speech.
 
 ## Accessibility Support
 
@@ -12,74 +12,67 @@ Document the accessibility features implemented in this application.
 
 | Accessibility Feature | Supported | Implementation Details |
 |---|---|---|
-| One-switch automatic scanning | Yes / No | |
-| Two-switch step scanning | Yes / No | |
-| Keyboard-only operation | Yes / No | |
-| Keyboard and mouse operation | Yes / No | |
-| Text-to-speech | Yes / No | |
-| Audio feedback | Yes / No | |
-| Tamil language support | Yes / No | |
-| Adjustable font size | Yes / No | |
-| High contrast | Yes / No | |
-| Pause and resume | Yes / No | |
-| Restart and repeat | Yes / No | |
+| One-switch automatic scanning | Yes | The highlight moves by itself; Space, Enter or a click anywhere selects. |
+| Two-switch step scanning | Yes | Tab, Right or Down arrow moves on; Space or Enter selects. Automatic scanning keeps running alongside unless a slow speed is chosen. |
+| Keyboard-only operation | Yes | Every function is available from the keyboard. Digit keys type directly. |
+| Keyboard and mouse operation | Yes | A click selects the highlighted button. In touch mode, a click chooses the button under the pointer. |
+| Text-to-speech | Yes | Uses the browser speech synthesizer. Prefers Indian English, then British English. |
+| Audio feedback | Yes | Each digit, cursor move and result is spoken. No sound files are used. |
+| Tamil language support | No | English only at present. |
+| Adjustable font size | Yes | Large, Extra large and Huge. |
+| High contrast | Yes | White and yellow on black. The contrast is fixed, not adjustable. |
+| Pause and resume | Yes | Escape or P on a keyboard. A switch press resumes. |
+| Restart and repeat | Partly | "Where am I" and "Read all" repeat information. There is no restart button. |
 
 ## One-Switch Access
 
-Describe:
-
-- How automatic scanning works.
-- How the learner selects an item using a single switch.
-- How scan speed and delay can be adjusted.
-- How the selected item is visually highlighted.
+- **Scanning:** on worksheets the highlight moves over three rows (Digits, Move, Actions). A press enters a row, and the highlight then moves over its buttons. After two passes with no choice it returns to the rows. Menus have a single row.
+- **Selecting:** Space, Enter, or a click or tap anywhere.
+- **Speed:** 2, 3, 6 or 9 seconds per item. The highlight also waits for speech to finish.
+- **Highlight:** a yellow button with a white outline, or a yellow outline around a row.
+- **Accidental presses:** a press within 0.4 seconds of the last one is ignored.
 
 ## Two-Switch Access
 
-Describe:
-
-- How the learner moves between options.
-- How the learner selects an option.
-- How predictable and consistent navigation is maintained.
+- **Move:** Tab, Right arrow or Down arrow.
+- **Select:** Space or Enter.
+- **Consistency:** the order of buttons never changes, and Exit is always last. Automatic scanning also continues; choose the slowest speed to reduce it.
 
 ## Keyboard Navigation
-
-Document the keyboard controls used by the application.
 
 | Key | Function |
 |---|---|
 | Space / Enter | Select |
-| Arrow keys | Navigate |
-| Escape | Exit or return |
-| P | Pause or resume |
-
-Modify the key mappings as appropriate for your application.
+| Tab / Right arrow / Down arrow | Move the highlight on |
+| 0 to 9 | Type a digit |
+| Escape / P | Pause or resume scanning |
 
 ## Universal Accessibility Features
 
-Describe the features that support inclusive use, including:
-
-- Clear and simple navigation.
-- Large interactive controls.
-- Adjustable contrast and font size.
-- Audio and visual feedback.
-- Avoidance of unnecessary time limits.
-- Pause, restart, and repeat options.
+- Three text sizes and large buttons.
+- High-contrast colours, with results also given in words and symbols.
+- Spoken and written feedback for every result.
+- No time limit on answers.
+- Every screen has an Exit button that asks for confirmation.
 
 ## Accessibility Testing
 
 | Test | Result | Remarks |
 |---|---|---|
-| One-switch operation | | |
-| Two-switch operation | | |
-| Keyboard-only operation | | |
-| Screen readability | | |
-| Audio feedback | | |
-| Learner usability | | |
+| One-switch operation | Partly tested | Simulated key presses in Chrome; no physical switch yet |
+| Two-switch operation | Partly tested | Simulated key presses in Chrome; no physical switch yet |
+| Keyboard-only operation | Partly tested | Simulated key presses in Chrome |
+| Screen readability | Partly tested | Screenshots checked at 1280 x 900, Extra large size |
+| Audio feedback | Partly tested | The text sent to speech was checked; not yet listened to |
+| Learner usability | Not tested | |
 
 ## Known Limitations
 
-Describe any accessibility limitations and planned improvements.
+- English only.
+- The voice depends on the browser and computer, and cannot be chosen in the app.
+- Pausing needs a keyboard.
+- Not tested with screen readers such as NVDA or Orca.
 
 ## Future Enhancements
 
-List accessibility features planned for future versions.
+- Voice menu, Tamil support, and pause and restart buttons that can be reached by switch.

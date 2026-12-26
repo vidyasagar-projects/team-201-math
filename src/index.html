@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Math Assistant</title>
+  <link rel="icon" href="assets/math.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">Math Assistant</h1>
+    <div id="status" class="status" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <div class="splash">
+      <img src="assets/math.png" alt="" width="160" height="160">
+      <p class="question">Math Assistant 2.0</p>
+      <p class="hint">Press your switch, the space bar, or click anywhere to start.</p>
+      <p class="hint small-hint">One switch: Space, Enter or click picks the highlighted button.<br>
+        Second switch: Tab or Right arrow moves the highlight on.<br>
+        Escape or P pauses scanning. Digit keys type directly.</p>
+      <p id="splash-note" class="hint"></p>
+    </div>
+  </main>
+
+  <nav id="panel" aria-label="Choices"></nav>
+
+  <div id="live" class="visually-hidden" aria-live="polite"></div>
+
+  <script src="js/speech.js"></script>
+  <script src="js/math.js"></script>
+  <script src="js/scanner.js"></script>
+  <script src="js/sheet.js"></script>
+  <script src="js/worksheets.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
